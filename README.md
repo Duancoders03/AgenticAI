@@ -36,8 +36,6 @@
 ## ✍️ Quy ước Quan trọng
 
 Dự án này tuân thủ các quy tắc trong [comment.md](file:///.antigravity/rules/comment.md):
+
 - **Ngôn ngữ mã nguồn**: Tiếng Anh.
 - **Chú thích (Comments)**: Luôn bằng **Tiếng Việt**, ngắn gọn, súc tích.
-
----
-*Dự án được xây dựng với sự hỗ trợ của Antigravity AI.*
